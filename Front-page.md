@@ -1,16 +1,18 @@
-#  proyecto de tecnología
+## *  Área-ㅤㅤㅤㅤㅤㅤㅤ :tecnología e informática 
+## * Proyecto de investigación-ㅤㅤㅤㅤㅤㅤ:ventilados casero USB
 
- IE fe y Alegría Aures
+### Equipo de trabajo:
 
-##  aplicación de materiales
+* Darwin Esneider Monroy delgado:ㅤㅤㅤㅤㅤ:Encargado de investigación y creación del proyecto
+* Yoryelys Cortez:ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ:Integrante
 
- **por:** 
- 
+Grado:ㅤ8-1
 
- 1. Darwin Esneider Monroy :  administrador de grupo materiales
- 
-1. Yoryelys Cortez:  integrante diseñador
-
+ profesor:ㅤ juan Carlos Pérez
 
 
+Año:ㅤ2023
+
+
+Institución:ㅤFe y alegría Aures
 
