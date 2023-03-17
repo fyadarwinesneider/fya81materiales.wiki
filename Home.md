@@ -1,15 +1,15 @@
-# proyecto de tecnología
+#  proyecto de tecnología
 
- IE fe y alegría aures
+ IE fe y Alegría Aures
 
 ##  aplicación de materiales
 
-##  **por:** 
+ **por:** 
  
 
- _1. Darwin Esneider Monroy :  administrador de grupo_ **/materiales**
+ 1. Darwin Esneider Monroy :  administrador de grupo materiales
  
-_1. Yoryelys Cortez:  integrante_ **/diseñador**
+1. Yoryelys Cortez:  integrante diseñador
 
 
 
