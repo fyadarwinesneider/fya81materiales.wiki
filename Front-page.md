@@ -1,5 +1,5 @@
 ## *  Área-ㅤㅤㅤㅤㅤㅤㅤ :tecnología e informática 
-## * Proyecto de investigación-ㅤㅤㅤㅤㅤㅤ:ventilados casero USB
+## * Proyecto de investigación-ㅤㅤㅤㅤㅤ:ventilados casero USB
 
 ### Equipo de trabajo:
 
