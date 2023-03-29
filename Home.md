@@ -1,9 +1,12 @@
 ## *  Áreaㅤㅤㅤㅤㅤㅤㅤ :tecnología e informática 
+
 ## * Proyecto de investigaciónㅤㅤㅤㅤㅤ:ventilados casero USB
+
+***
 
 ### Equipo de trabajo:
 
-* Darwin Esneider Monroy delgado:ㅤㅤㅤㅤㅤ:Encargado de investigación y creación del proyecto
+* Darwin Esneider Monroy delgado:ㅤㅤㅤㅤㅤ:Encargado de investigación y creación del proyecto...
 
 grado:ㅤ8-1
 
