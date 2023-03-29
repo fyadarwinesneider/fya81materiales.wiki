@@ -14,11 +14,11 @@ grado:ㅤ8-1
 
 ***
 
- profesor área tecnologia:ㅤ juan Carlos Pérez
+ profesor área tecnología (a):ㅤ juan Carlos Pérez
 
 ***
  
-profesor área tecnologia:ㅤ reinalda
+profesor (a) área tecnología :ㅤ reinalda
 
 ***
 
