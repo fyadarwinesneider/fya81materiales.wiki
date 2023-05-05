@@ -7,7 +7,7 @@
 ### Equipo de trabajo:
 
 * Darwin Esneider Monroy delgado:ㅤㅤㅤㅤㅤㅤ:Encargado de investigación y creación del proyecto...
-* Jonathan Giraldo arango:ㅤㅤㅤㅤㅤㅤㅤㅤㅤ:mienbro de investigación
+
 ***
 
 
