@@ -9,7 +9,7 @@ se da a entender que es una de las energias que el ser humano puede obtener faci
 por otro lado tambien tiene sus contras por la contaminacion natural que influye en metodos de extraccion poco demandantes.
 
 ***
-### ENERGIA CONVENCIONAL 
+### ENERGIA NO CONVENCIONAL 
 
 se refiere a este tipo de eneerfia que se crean, perro son muy limitadas para el consumo humano tambien requieren mas costos dentro de estas enontramos energia nuclear, solar, eolica, quimica etc...
 
