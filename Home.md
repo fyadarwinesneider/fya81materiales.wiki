@@ -22,7 +22,7 @@ grado:ㅤ8-1
 
 ***
 
- profesor área tecnología (a):ㅤ juan Carlos Pérez
+ profesor (a) área tecnología (a):ㅤ juan Carlos Pérez
 
 
 
