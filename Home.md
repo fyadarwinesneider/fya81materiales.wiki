@@ -6,7 +6,7 @@
 
 ### Equipo de trabajo:
 
-* Darwin Esneider Monroy delgado:ㅤㅤㅤㅤㅤㅤ:Encargado de investigación y creación del proyecto, responsable de todo el proyecto...
+* Darwin Esnider Monroy delgado:ㅤㅤㅤㅤㅤㅤ:Encargado de investigación y creación del proyecto, responsable de todo el proyecto...
 
 ***
 
