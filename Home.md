@@ -22,7 +22,7 @@ grado:ㅤ8-1
 
 ***
 
- profesor (a) área tecnología (a):ㅤ juan Carlos Pérez
+ profesor (a) área tecnología :ㅤ juan Carlos Pérez
 
 
 
@@ -38,5 +38,5 @@ Año:ㅤ2023
 
 ***
 
-Institución:ㅤFe y alegría Aures
+Institución:ㅤFE Y ALEGRIA AURES
 
